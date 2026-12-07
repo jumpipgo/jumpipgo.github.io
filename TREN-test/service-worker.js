@@ -7,7 +7,7 @@ const CACHE_PREFIX = 'meso-test';
 // Имя получает отпечаток сборки (scripts/stamp-sw.mjs). Префикс отделяет
 // тестовую сборку от продовой: на одном origin (`jumpipgo.github.io`) чистка
 // `activate` иначе удаляла бы чужой кэш вместе со своим.
-const CACHE_NAME = CACHE_PREFIX + '-3fb77ba13212';
+const CACHE_NAME = CACHE_PREFIX + '-9d646c030509';
 const APP_SHELL = [
   './',
   './index.html',
